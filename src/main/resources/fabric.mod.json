@@ -8,8 +8,7 @@
 		"Cut_Midori"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/Cut-Midori/tutorialmod-template-1.21.11"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/tutorialmod/icon.png",
